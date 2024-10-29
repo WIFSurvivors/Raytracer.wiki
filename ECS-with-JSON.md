@@ -72,11 +72,13 @@ Stored are entities such as primitive Objects, light sources etc.
         "type": "obj",
         "path": "some/relative/path/to/obj/file/cube"
       },
+    "materials": {
       "5": {
         "type": "mat",
         "path": "some/relative/path/to/mat/file/wood"
       }
     }
   }
+}
 }
 ```
