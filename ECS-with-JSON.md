@@ -5,7 +5,8 @@ Data is referenced with UUIDs.
 Stored are entities such as primitive Objects, light sources etc.
 
 
-```{
+```
+{
   "entities": {	  
     "cube": {
       "uuid": 1,
@@ -76,9 +77,9 @@ Stored are entities such as primitive Objects, light sources etc.
       "5": {
         "type": "mat",
         "path": "some/relative/path/to/mat/file/wood"
+        }
       }
     }
   }
-}
 }
 ```
