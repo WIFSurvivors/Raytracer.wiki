@@ -1,1 +1,13 @@
-Welcome to the Raytracer wiki!
+# WIFSurvivors Raytracer Wiki
+Here you can find all important information regarding our Project
+
+## Overview
+
+## Docs
+[Here](https://github.com/WIFSurvivors/Raytracer/wiki/Documents-and-References)
+
+## JSON
+[Here](https://github.com/WIFSurvivors/Raytracer/wiki/ECS-with-JSON) is the current JSON file with an explaination
+
+## UML
+[Here](https://github.com/WIFSurvivors/Raytracer/wiki/UML-Diagrams) are all UML Diagrams
