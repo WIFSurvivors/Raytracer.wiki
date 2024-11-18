@@ -15,5 +15,3 @@
 
 ### Render System
 ![bP3DIWH138Jl_HJDdFnX3hx1Wk8FA8Whxa54skcm4vZk34cwTnVntStEhABUl1JrXIGKjH0Dh2KDhXk2Y7-0786NEr58xwvztM2EjBbNDby3cOvCQmxfvi9yHsai2ii-sD4qaOwl0TUzpdw5KVl38cN8AiylpXWpwjNjvUhesBdJIXZzVc8qGnbZKFZ62A9CE-CFzold-TVRVTJwHgOu](https://github.com/user-attachments/assets/1875769b-6ee5-413d-9e2b-cada14322760)
-
-We use Plantuml for creating the UML Diagrams for our Components
