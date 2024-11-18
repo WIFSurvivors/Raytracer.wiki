@@ -1,0 +1,13 @@
+# Here a list of drawn notes and referenced documents is maintained
+
+## Raytracing
+* [Simple Ray Tracer using compute Shaders](https://github.com/VictorGordan/opengl-tutorials/tree/main/Compute%20Shaders)
+* [Simple RT with ECS](https://github.com/amengede/OpenGL-for-Beginners/tree/main/week%2013%20compute%20shaders/3%20one%20sphere)
+* [RT in one Weekend](https://github.com/RayTracing/raytracing.github.io/)
+* [Graphics for Spaces](https://antongerdelan.net/opengl/raycasting.html)
+* [triangle_intersection (PDF)](https://github.com/user-attachments/files/17803301/triangle_intersection.pdf)
+* [Sphere Intersection Math (PDF-Drawing)](https://github.com/user-attachments/files/17803284/Sphere.Intersection.Math.pdf)
+
+## GUI
+
+## ECS
