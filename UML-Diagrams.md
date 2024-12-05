@@ -7,7 +7,12 @@
 
 ### ECS - Entity Component System 
 
+#### Class Diagram
 ![bLLHRjim3FtNAOZkeqbR1nZs5tH53x0x69hD9W9ioPCKhqMRdNrK9DfIrGreVsezFZy-agRowBoq_ZGEOi0d3zw0LOUZXrvPxBmoMeXkaCu1weFI-2e0PgDwK5hvpPPF5v4VnamhDA9pye04d8LGsgDzaXs2Ut4UHvAvxInAZvlJIVLREbeSPnFeq0GelCM9lV8lRNmnOPqSqSeI6uBl](https://github.com/user-attachments/assets/8fe5e409-588c-4bc0-83b5-2011bfb6261f)
+
+#### Sequence Diagram
+
+![image](https://github.com/user-attachments/assets/d6674b82-5f36-43af-b81a-f1abc44f3b2c)
 
 ### TCP Server 
 
