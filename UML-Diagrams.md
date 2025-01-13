@@ -1,7 +1,7 @@
 # UML Diagrams 
 ## General Overview
 
-![image](https://github.com/user-attachments/assets/8e2aa3bc-5a1b-4aba-a178-d8710eda5813)
+![component_diagram](https://github.com/user-attachments/assets/5ad87572-8d19-417c-97e3-55b5c4a6d7bd)
 
 
 
