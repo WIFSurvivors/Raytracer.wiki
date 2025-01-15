@@ -4,10 +4,10 @@
 ![component_diagram](https://github.com/user-attachments/assets/5ad87572-8d19-417c-97e3-55b5c4a6d7bd)
 
 Our Application is separated more or less in 4 components. 
-- GUI
+- C# GUI
 - C++ TCP-Server & C# TCP-Client
-- ECS
-- Raytracer
+- C++ ECS
+- GLSL Raytracer
 
 
 ### ECS - Entity Component System 
