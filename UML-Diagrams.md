@@ -21,9 +21,12 @@ Our Application is separated more or less in 4 components.
 
 ### TCP Server 
 
-![image](https://github.com/user-attachments/assets/ca3b4971-4530-4d74-9ee9-7b8274cf516e)
+![image](https://github.com/user-attachments/assets/e42ff244-5a79-4adc-af1e-12c889edcc4e)
 
-The TCP-Server is created using the Command-Pattern so that commands can be encapsulated. The main focus is to make the commands undoable. For that, commands are stored in a queue in the CommandManager. 
+
+The TCP-Server is created using the Command-Pattern so that commands can be encapsulated. The main focus is to make the commands undoable. For that, commands are stored in a queue in the CommandManager. Therefore a stack holds the last commands, so that them can be undone. For that a hierarchy on commands is defined. 
+TcpCommand <|- UndoableCommand (extending with undo method) <|-- CommandImplementation
+
 To visualize what happens if a TcpCommand is sent from the TcpClient, see following sequence diagram: 
 ![sequence_tcp](https://github.com/user-attachments/assets/525b4920-17ed-434b-aa8a-f9e9fd1dc6c3)
 
