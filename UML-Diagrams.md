@@ -45,7 +45,7 @@ It also contains a `GLFWLoader`, responsible for handling resources related to t
 
 The `TreeBuilder` class is designed to construct and manage trees, with each node uniquely identified by a UUID. It incorporates with different node & data class to represent individual tree elements, including parent and child relationships. It integrates a JSON parser to deserialize the information received from the `EcsApi`.
 
-The control is mainly realized via the `Slider` for translation, rotation and scaling for all three dimensions. Only the corresponding slider executes the `EcsApi` call in `SliderPreviewMouseUp()` . The textboxes (tree) and buttons are mapped directly to the slider. This approach avoids inconsistencies. 
+The control is mainly realized via the `Slider` for the position, rotation and scaling in all three dimensions. Only the corresponding slider executes the `EcsApi` call in `SliderPreviewMouseUp()` . The textboxes (tree) and buttons are mapped directly to the slider. This approach avoids inconsistencies. 
 
 
 
