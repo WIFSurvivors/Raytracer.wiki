@@ -43,7 +43,7 @@ To visualize what happens if a TcpCommand is sent from the TcpClient, see follow
 `MainWindow` is the main class which manages various attributes and components necessary for the graphical user interface and its interactions with an Entity Component System (ECS).
 It also contains a `GLFWLoader`, responsible for handling resources related to the GLFW library, such as the GLFWWindow, which shows the Raytracer in Realtime. Additionally, there are `TreeBuilder` instances used for constructing and managing entities and components as well as their options.
 
-The `TreeBuilder` class is designed to construct and manage trees, with each node uniquely identified by a UUID. It incorporates with different node & data class to represent individual tree elements, including parent and child relationships. It integrates a JSON parser to deserialize the information received from the 'EcsApi'.
+The `TreeBuilder` class is designed to construct and manage trees, with each node uniquely identified by a UUID. It incorporates with different node & data class to represent individual tree elements, including parent and child relationships. It integrates a JSON parser to deserialize the information received from the `EcsApi`.
 
 
 
