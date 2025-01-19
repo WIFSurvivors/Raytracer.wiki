@@ -38,7 +38,7 @@ To visualize what happens if a TcpCommand is sent from the TcpClient, see follow
 
 ### GUI Architecture
 
-![GUI_Architecture](https://github.com/user-attachments/assets/03203e44-0eb3-4c7f-a626-33e9f678fc80)
+![GUI_Architecture](https://github.com/user-attachments/assets/35984e07-8279-4dd2-84df-dd4f57e17ed6)
 
 `MainWindow` is the main class which manages various attributes and components necessary for the graphical user interface and its interactions with an Entity Component System (ECS).
 It also contains a `GLFWLoader`, responsible for handling resources related to the GLFW library, such as the GLFWWindow, which shows the Raytracer in Realtime. Additionally, there are `TreeBuilder` instances used for constructing and managing entities and components as well as their options.
