@@ -38,6 +38,6 @@ To visualize what happens if a TcpCommand is sent from the TcpClient, see follow
 
 ### GUI Architecture
 
-![GUI_Architecture](https://github.com/user-attachments/assets/e5954e94-80fd-4d73-ab88-57fa86555015)
+![GUI_Architecture](https://github.com/user-attachments/assets/03203e44-0eb3-4c7f-a626-33e9f678fc80)
 
 
