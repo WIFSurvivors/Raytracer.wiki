@@ -19,7 +19,8 @@ Our Application is separated more or less in 4 components.
 
 ![image](https://github.com/user-attachments/assets/d6674b82-5f36-43af-b81a-f1abc44f3b2c)
 
-### TCP Server 
+### TCP 
+#### TCP Server C++ 
 
 ![image](https://github.com/user-attachments/assets/e42ff244-5a79-4adc-af1e-12c889edcc4e)
 
@@ -29,7 +30,9 @@ TcpCommand <|- UndoableCommand (extending with undo method) <|-- CommandImplemen
 
 To visualize what happens if a TcpCommand is sent from the TcpClient, see following sequence diagram: 
 ![sequence_tcp](https://github.com/user-attachments/assets/525b4920-17ed-434b-aa8a-f9e9fd1dc6c3)
-
+#### TCP Client C#
+On the GUI side there is a tcp client needed. The GUI cannot directly access the tcpClient, the tcpClient is wrapped via a Class named EcsApi. 
+The EcsApi holds all commands implemented to access the ecsApi and aggregates the commands to the tcpServer.
 ### Render System
 
 ![TL9DRzim3BthLt0vPMbJODjjfwxT1lHGR6Y6xcWeCkq8aqL3f9DcnVxxA4S6yh41GQn7lYUHZxnbiKc6BfWtii4EeG_MHnEm4H22vDkDGEqJEl4KZN71CiDF7slQFTfeMqol1hRetaFLqS3udNZ2x19YNFdVQA19jiFrq3IOAjP8vMm8Q-j-pNVZNTUWlyrR0skY0BoX8TJtWHZd6k](https://github.com/user-attachments/assets/e84c6d3f-ae4b-4130-b989-6f7c272e9427)
