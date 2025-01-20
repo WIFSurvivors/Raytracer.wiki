@@ -1,12 +1,15 @@
 # User Guide
 
 ## Installation
-Installation is currently only supported on Windows.
-Every other OS must be built from source.
+Installation is currently only supported on Windows. For other operating systems, the program must be built from source.  
+
 ### Install with Installer
-* In the Engine folder of the github repository is a file called **Engine-Version-win64.exe**
-* Start it as administrator and follow the instructions on screen.
-* The Raytracer can be found unter `$User/Desktop/Raytracer.lnk`
+1. Download the latest release from the [Releases Page](https://github.com/WIFSurvivors/Raytracer/releases).
+2. Locate the file **Engine-Version-win64.exe** in the release package.
+3. Run the installer as administrator and follow the on-screen instructions.
+4. After installation, you can find the Raytracer shortcut at:  
+   `$User/Desktop/Raytracer.lnk`
+
 ### Install and build from source
 
 | Software | Version     |
