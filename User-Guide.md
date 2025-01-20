@@ -6,7 +6,7 @@ Every other OS must be built from source.
 ### Install with Installer
 * In the Engine folder of the github repository is a file called **Engine-Version-win64.exe**
 * Start it as administrator and follow the instructions on screen.
-* The Raytracer can be found unter `{InstallDirectory}/Raytracer.lnk`
+* The Raytracer can be found unter `$User/Desktop/Raytracer.lnk`
 ### Install and build from source
 
 | Software | Version     |
