@@ -13,11 +13,10 @@ Our Application is separated more or less in 4 components.
 ### ECS - Entity Component System 
 
 #### Class Diagram
-![bLLHRjim3FtNAOZkeqbR1nZs5tH53x0x69hD9W9ioPCKhqMRdNrK9DfIrGreVsezFZy-agRowBoq_ZGEOi0d3zw0LOUZXrvPxBmoMeXkaCu1weFI-2e0PgDwK5hvpPPF5v4VnamhDA9pye04d8LGsgDzaXs2Ut4UHvAvxInAZvlJIVLREbeSPnFeq0GelCM9lV8lRNmnOPqSqSeI6uBl](https://github.com/user-attachments/assets/8fe5e409-588c-4bc0-83b5-2011bfb6261f)
+![VLPBRziu4BxhLypc4kTXRrkWby0rwcRT8eksMKJAOKy2BOrjeXAf9QcqHjh_tk534cKxwuir3yxZcsyelTU6ATFMLV97ezYsPb2nlMmDw1eD4omvrz-uQ9XYDLHSeDat25APdOmjMoNRvaxiK74wL22yYQr2bgYnWTTlNoNd5MuC60cARtS6IgwmC5oA93b_Pty07vRf2juT_PAag](https://github.com/user-attachments/assets/67a4c16a-0f31-4834-a727-c159844c5db4)
 
 #### Sequence Diagram
-
-![image](https://github.com/user-attachments/assets/d6674b82-5f36-43af-b81a-f1abc44f3b2c)
+![hPJ1Re9048Rl-nHxAnhn0OmO4-kXINiodanZjZ3HJMKmkqiJtxx0BZWCrPZK2n5c_d__-GPSMgUCA_EJiDyQpygeN5ftEK5rDJfjAaaYDoaWo9K1vNI1Cad4BbxufpCvdwTr0HQBQ8q7ZJ2UI5GvZ8HAdVwfAhvJU9UuKcwtRwyV2jK1Z1oFgOLuwKIqYMZNwBIxR5nXgWfJHqGp8](https://github.com/user-attachments/assets/f7cd0bdf-a259-4ced-b5ad-6ae9c0c1ea3f)
 
 ### TCP 
 #### TCP Server C++ 
