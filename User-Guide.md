@@ -3,7 +3,7 @@
 ## Installation
 Installation is currently only supported on Windows. For other operating systems, the program must be built from source.  
 
-### Install with Installer
+### Install with Installer (recommended)
 1. Download the latest release from the [Releases Page](https://github.com/WIFSurvivors/Raytracer/releases).
 2. Locate the file **Engine-Version-win64.exe** in the release package.
 3. Run the installer as administrator and follow the on-screen instructions.
