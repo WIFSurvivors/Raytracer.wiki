@@ -58,8 +58,8 @@ The Intensity and color of the light is set in the ComponentOptions
 4. **Interaction and Manipulation**
 
 
-## Options
-### File Dropdown
+## Menu
+### File 
 * Import Scene
    - Opens a file dialog to import a scene file
 * Export Scene
@@ -69,7 +69,7 @@ The Intensity and color of the light is set in the ComponentOptions
    - displays a helpmenu containing shortcuts
 * Exit
    - shuts down the raytracer
-### Add Dropdown
+### Add 
 * Add Entity
    - displays a textfield to name the new Entity
    - adds then a new Entity inside the currenty selected TreeItem with the name
@@ -79,7 +79,8 @@ The Intensity and color of the light is set in the ComponentOptions
    - Adds a new LightComponent with default parameters
 * Add Camera
    - Adds a new CameraComponent with default parameters
-
+### Settings
+* 
 
 
 ## Functions
