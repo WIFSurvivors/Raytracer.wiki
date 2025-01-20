@@ -29,6 +29,9 @@ TcpCommand <|- UndoableCommand (extending with undo method) <|-- CommandImplemen
 
 To visualize what happens if a TcpCommand is sent from the TcpClient, see following sequence diagram: 
 ![sequence_tcp](https://github.com/user-attachments/assets/525b4920-17ed-434b-aa8a-f9e9fd1dc6c3)
+
+##### Note: If the command that is executed is an Undoable command, the command is pushed into a stack holding the undoable commands. Later when an undo command is executed, the top Command of the undo_stack is accessed and the undo function is executed.
+Furthermore, if something is removed, or the scene is changed, for consistency purposes, the undo_stack is cleared. 
 #### TCP Client C#
 On the GUI side there is a tcp client needed. The GUI cannot directly access the tcpClient, the tcpClient is wrapped via a Class named EcsApi. 
 The EcsApi holds all commands implemented to access the ecsApi and aggregates the commands to the tcpServer.
