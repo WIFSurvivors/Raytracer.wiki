@@ -59,5 +59,44 @@ The Intensity and color of the light is set in the ComponentOptions
 
 
 ## Options
+### File Dropdown
+* Import Scene
+   - Opens a file dialog to import a scene file
+* Export Scene
+   - Opens a file dialog to select the folder and filename for exporting 
+   - Exports the current scene to a json file 
+* Help
+   - displays a helpmenu containing shortcuts
+* Exit
+   - shuts down the raytracer
+### Add Dropdown
+* Add Entity
+   - displays a textfield to name the new Entity
+   - adds then a new Entity inside the currenty selected TreeItem with the name
+* Add Render
+   - Adds a new RenderComponent with default parameters
+* Add Light
+   - Adds a new LightComponent with default parameters
+* Add Camera
+   - Adds a new CameraComponent with default parameters
+
+
 
 ## Functions
+
+## Known Limitations
+
+The Raytracer is WIP, as such, some features are not implemented yet or not working correctly:
+
+* When a new object file is loaded, the entity must be moved 1x to display the new loaded Entity
+* Switching to a different main camera is not supported
+* When the main camera Entity has multiple components, the main camera Entity can be deleted and the Engine crashes
+
+
+
+
+
+
+
+
+
