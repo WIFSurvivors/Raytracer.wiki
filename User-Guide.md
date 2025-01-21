@@ -83,7 +83,12 @@ The Intensity and color of the light is set in the ComponentOptions
 * Add Camera
    - Adds a new CameraComponent with default parameters
 ### Settings
-* 
+* Bounces
+   - The number of bounces can be configured to reflect hardware capabilities
+* FPS
+   - The FPS at which the Raytracer Engine tries to render the image
+* Print ECS Table 
+   - Outputs te current state of the ECS to the Engine.exe Console Window
 
 
 ## Functions
