@@ -114,7 +114,7 @@ Multiple clicks on the slider button switch between the scaling slider and the t
 
 | Zoom Slider| Scaling Slider|
 | -------- | -------    |
-| ![grafik](https://github.com/user-attachments/assets/4aa90225-3609-41a8-bb71-580eaac6996b) |![grafik](https://github.com/user-attachments/assets/70280872-12fd-4b90-9ce3-3e06f48694fa)   |
+| ![grafik](https://github.com/user-attachments/assets/a2011f0d-24ce-49c0-ad97-cfd3357e9175) |![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
 
 ## Known Limitations
 
