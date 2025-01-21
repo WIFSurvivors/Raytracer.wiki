@@ -101,10 +101,20 @@ There are three buttons available to show additional information
 2. Buttons: Provides Buttons for coarse control and positioning 
 3. Sliders: Shows sliders for the different entityoptions available
 
+---
+### Show Button Control Panel
 ![grafik](https://github.com/user-attachments/assets/df50b0fb-b13d-497a-b8cc-2e3e4d5e9c4c)
 
 1. Switches between the GUI Log and the Engine Log
 2. Switches between the different rotation options
+
+---
+### Show Slider Control Panel
+Multiple clicks on the slider button switch between the Zoom slider and the transform sliders
+
+| Zoom Slider| Transform Slider|
+| -------- | -------    |
+| ![grafik](https://github.com/user-attachments/assets/4aa90225-3609-41a8-bb71-580eaac6996b) |![grafik](https://github.com/user-attachments/assets/bed20b8d-a59d-4642-bf2a-3c8cf26e751d)   |
 
 ## Known Limitations
 
