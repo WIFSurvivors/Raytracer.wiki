@@ -12,6 +12,12 @@ Our Application is separated more or less in 4 components.
 
 ### ECS - Entity Component System 
 
+Starting point of the application is the Engine class. There you can start by loading a scene, either a pre-generated test scene or a .json file. Afterwards, you can start the main-loop. You can change the scene at run time using the `change_scene()`-method.
+
+Everything regarding logic is processed via the Scene. Scene saves various systems and managers. For example, you can add a entity, which is then forwarded into the EntityStorage. What to add logic? Try adding a RenderComponent via the RenderSystem (which can be accessed via Scene).
+
+It's important to note here, that every created entity, component and asset is stored in the UUIDManager. This UUIDManager is mapping the created UUID to a Storage container (LightSystem, CameraSystem, RenderSystem, AssetManager, EntityStorage). Using this mapping, the TCP server can access existing data.
+
 #### Class Diagram
 ![VLPBRziu4BxhLypc4kTXRrkWby0rwcRT8eksMKJAOKy2BOrjeXAf9QcqHjh_tk534cKxwuir3yxZcsyelTU6ATFMLV97ezYsPb2nlMmDw1eD4omvrz-uQ9XYDLHSeDat25APdOmjMoNRvaxiK74wL22yYQr2bgYnWTTlNoNd5MuC60cARtS6IgwmC5oA93b_Pty07vRf2juT_PAag](https://github.com/user-attachments/assets/67a4c16a-0f31-4834-a727-c159844c5db4)
 
