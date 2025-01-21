@@ -110,9 +110,9 @@ There are three buttons available to show additional information
 
 ---
 ### Show Slider Control Panel
-Multiple clicks on the slider button switch between the Zoom slider and the transform sliders
+Multiple clicks on the slider button switch between the scaling slider and the transform sliders:
 
-| Zoom Slider| Transform Slider|
+| Zoom Slider| Scaling Slider|
 | -------- | -------    |
 | ![grafik](https://github.com/user-attachments/assets/4aa90225-3609-41a8-bb71-580eaac6996b) |![grafik](https://github.com/user-attachments/assets/70280872-12fd-4b90-9ce3-3e06f48694fa)   |
 
