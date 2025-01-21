@@ -92,6 +92,19 @@ The Intensity and color of the light is set in the ComponentOptions
 
 
 ## Functions
+### Showing Controls and Log Output
+
+![grafik](https://github.com/user-attachments/assets/8a10dd3f-6046-4748-89b4-893682c37fb6)
+
+There are three buttons available to show additional information
+1. Log: shows the Log output and engine output 
+2. Buttons: Provides Buttons for coarse control and positioning 
+3. Sliders: Shows sliders for the different entityoptions available
+
+![grafik](https://github.com/user-attachments/assets/df50b0fb-b13d-497a-b8cc-2e3e4d5e9c4c)
+
+1. Switches between the GUI Log and the Engine Log
+2. Switches between the different rotation options
 
 ## Known Limitations
 
