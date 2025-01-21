@@ -24,6 +24,9 @@ It's important to note here, that every created entity, component and asset is s
 #### Sequence Diagram
 ![hLJ1Ze8m5Bpp5Uy81lm0eyR4zR39xibuSZUcqhVI2A-cBPluzriiO2shCTcz8DAPwRoPma8RfanTbP4-2ZennIhGvboYlIgHNrPcCrZdI0XBXSm8IJ2RHTjixfvEO3hDcmMSp-CL7GJXA0LY5IOHoutujYiE6JcLp38tczUNTqRiW0f68r_20wt827DU6waiBe35daBYSTx4eJ3hi](https://github.com/user-attachments/assets/66fd9d1f-7ca0-4a7b-87cb-c6570d75737a)
 
+#### Scene data in a JSON
+![pLPTRy8W57tlhp0yQsrhSNPF9kvboPwM-RGi2wMeTGeDq6MRyRyFg9hr0pJPJCPJwJdb7hZdNZeL4d6v5enwEw-d1Y1Kvl8JtFQUpLoFtUd9C2ZQ4eK3NAO4zEjOMUQPniRnE0Xnl1Zulj_aF754nGR9d555hIzk20KJkHKrZ0y53Q0VzBjXBJ-mebyALT-sm7sR3pYJTg4dAVPOM-1](https://github.com/user-attachments/assets/f22663c3-6fa2-432a-a8ef-142deee101a1)
+
 ### TCP 
 #### TCP Server C++ 
 
