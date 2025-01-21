@@ -114,7 +114,7 @@ Multiple clicks on the slider button switch between the Zoom slider and the tran
 
 | Zoom Slider| Transform Slider|
 | -------- | -------    |
-| ![grafik](https://github.com/user-attachments/assets/4aa90225-3609-41a8-bb71-580eaac6996b) |![grafik](https://github.com/user-attachments/assets/bed20b8d-a59d-4642-bf2a-3c8cf26e751d)   |
+| ![grafik](https://github.com/user-attachments/assets/4aa90225-3609-41a8-bb71-580eaac6996b) |![grafik](https://github.com/user-attachments/assets/70280872-12fd-4b90-9ce3-3e06f48694fa)   |
 
 ## Known Limitations
 
