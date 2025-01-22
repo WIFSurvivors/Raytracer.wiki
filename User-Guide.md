@@ -116,6 +116,13 @@ Multiple clicks on the slider button switch between the scaling slider and the t
 | -------- | -------    |
 | ![grafik](https://github.com/user-attachments/assets/a2011f0d-24ce-49c0-ad97-cfd3357e9175) |![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
 
+
+### Shortcuts
+*ctrl+z = undo last undoable command
+*del = remove selected entity/component
+*click on \"obj_path\" or \"mat_path\" to select an new .obj/.mtl-file
+
+
 ## Known Limitations
 
 The Raytracer is WIP, as such, some features are not implemented yet or not working correctly:
