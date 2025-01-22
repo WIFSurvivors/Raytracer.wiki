@@ -19,6 +19,7 @@
 * [Boost UUID](https://www.boost.org/doc/libs/1_73_0/libs/uuid/doc/uuid.html)
 * [Cppreferences](https://en.cppreference.com/w/)
 * [Inspiration to Log](https://www.geeksforgeeks.org/logging-system-in-cpp/)
+* [Variadic Table Printer]( https://github.com/friedmud/variadic_table)
 
 ## JSON
 * [Generating JSON Parser with Quicktype](https://app.quicktype.io/)
