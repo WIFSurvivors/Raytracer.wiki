@@ -9,6 +9,7 @@ Our Application is separated more or less in 4 components.
 - C++ ECS
 - GLSL Raytracer
 
+---
 
 ### ECS - Entity Component System 
 
@@ -27,6 +28,8 @@ It's important to note here, that every created entity, component and asset is s
 #### Scene data in a JSON
 ![pLPTRy8W57tlhp0yQsrhSNPF9kvboPwM-RGi2wMeTGeDq6MRyRyFg9hr0pJPJCPJwJdb7hZdNZeL4d6v5enwEw-d1Y1Kvl8JtFQUpLoFtUd9C2ZQ4eK3NAO4zEjOMUQPniRnE0Xnl1Zulj_aF754nGR9d555hIzk20KJkHKrZ0y53Q0VzBjXBJ-mebyALT-sm7sR3pYJTg4dAVPOM-1](https://github.com/user-attachments/assets/f22663c3-6fa2-432a-a8ef-142deee101a1)
 
+---
+
 ### TCP 
 #### TCP Server C++ 
 ![image](https://github.com/user-attachments/assets/09112275-4a55-475e-820a-ae625206f8a2)
@@ -37,18 +40,21 @@ TcpCommand <|- UndoableCommand (extending with undo method) <|-- CommandImplemen
 To visualize what happens if a TcpCommand is sent from the TcpClient, see following sequence diagram: 
 ![sequence_tcp](https://github.com/user-attachments/assets/525b4920-17ed-434b-aa8a-f9e9fd1dc6c3)
 
-##### Note: If the command that is executed is an Undoable command, the command is pushed into a stack holding the undoable commands. Later when an undo command is executed, the top Command of the undo_stack is accessed and the undo function is executed.
+Note: If the command that is executed is an Undoable command, the command is pushed into a stack holding the undoable commands. Later when an undo command is executed, the top Command of the undo_stack is accessed and the undo function is executed.
 Furthermore, if something is removed, or the scene is changed, for consistency purposes, the undo_stack is cleared. 
+
 #### TCP Client C#
 On the GUI side there is a tcp client needed. The GUI cannot directly access the tcpClient, the tcpClient is wrapped via a Class named EcsApi. 
 The EcsApi holds all commands implemented to access the ecsApi and aggregates the commands to the tcpServer.
+
+---
 
 ### Render System
 ![render_system](https://github.com/user-attachments/assets/e84c6d3f-ae4b-4130-b989-6f7c272e9427)
 
 ![grafik](https://github.com/user-attachments/assets/661c184f-7627-4cf4-b885-7182d7404a6f)
 
-
+---
 
 ### GUI Architecture
 
