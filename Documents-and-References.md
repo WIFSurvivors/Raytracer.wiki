@@ -29,3 +29,6 @@
 ## TCP
 * [Server](https://www.boost.org/doc/libs/1_38_0/doc/html/boost_asio/tutorial.html)
 
+## Installer
+* [Installer](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Packaging%20With%20CPack.html)
+
