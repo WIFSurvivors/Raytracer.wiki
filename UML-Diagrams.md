@@ -29,9 +29,7 @@ It's important to note here, that every created entity, component and asset is s
 
 ### TCP 
 #### TCP Server C++ 
-
-![image](https://github.com/user-attachments/assets/e42ff244-5a79-4adc-af1e-12c889edcc4e)
-
+![image](https://github.com/user-attachments/assets/09112275-4a55-475e-820a-ae625206f8a2)
 
 The TCP-Server is created using the Command-Pattern so that commands can be encapsulated. The main focus is to make the commands undoable. For that, commands are stored in a queue in the CommandManager. Therefore a stack holds the last commands, so that them can be undone. For that a hierarchy on commands is defined. 
 TcpCommand <|- UndoableCommand (extending with undo method) <|-- CommandImplementation
