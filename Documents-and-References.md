@@ -16,3 +16,4 @@
 * [Fix your timestep](https://gafferongames.com/post/fix_your_timestep/)
 * [Boost UUID](https://www.boost.org/doc/libs/1_73_0/libs/uuid/doc/uuid.html)
 * [Cppreferences](https://en.cppreference.com/w/)
+* "Programmieren 3" Script from Dr. Bayerl (THU)
