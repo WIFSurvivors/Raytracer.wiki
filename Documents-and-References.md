@@ -14,6 +14,7 @@
 ## ECS
 * [Game Loop](https://gameprogrammingpatterns.com/game-loop.html)
 * [Fix your timestep](https://gafferongames.com/post/fix_your_timestep/)
+* [Inspiration for Execution Order in Game Loop](https://docs.unity3d.com/Manual/execution-order.html)
 * [Boost UUID](https://www.boost.org/doc/libs/1_73_0/libs/uuid/doc/uuid.html)
 * [Cppreferences](https://en.cppreference.com/w/)
 * [Inspiration to Log](https://www.geeksforgeeks.org/logging-system-in-cpp/)
