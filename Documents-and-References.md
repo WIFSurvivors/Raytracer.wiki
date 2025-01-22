@@ -13,3 +13,4 @@
 
 ## ECS
 * [Game Loop](https://gameprogrammingpatterns.com/game-loop.html)
+* [Fix your timestep](https://gafferongames.com/post/fix_your_timestep/)
