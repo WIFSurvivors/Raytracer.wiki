@@ -118,9 +118,9 @@ Multiple clicks on the slider button switch between the scaling slider and the t
 
 
 ### Shortcuts
-*ctrl+z = undo last undoable command
-*del = remove selected entity/component
-*click on \"obj_path\" or \"mat_path\" to select an new .obj/.mtl-file
+* ctrl+z = undo last undoable command
+* del = remove selected entity/component
+* click on \"obj_path\" or \"mat_path\" to select an new .obj/.mtl-file
 
 
 ## Known Limitations
