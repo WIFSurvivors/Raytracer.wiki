@@ -12,3 +12,4 @@
 * [Microsoft WPF documentation](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/?view=netdesktop-8.0)
 
 ## ECS
+* [Game Loop](https://gameprogrammingpatterns.com/game-loop.html)
