@@ -10,8 +10,9 @@
 
 ## GUI
 * [Microsoft WPF documentation](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/?view=netdesktop-8.0)
+* [GDICapture.cs](https://learn.microsoft.com/en-us/windows/win32/gdi/capturing-an-image)
 
-## ECS
+## ECS + UUID
 * [Game Loop](https://gameprogrammingpatterns.com/game-loop.html)
 * [Fix your timestep](https://gafferongames.com/post/fix_your_timestep/)
 * [Inspiration for Execution Order in Game Loop](https://docs.unity3d.com/Manual/execution-order.html)
