@@ -18,3 +18,9 @@
 * [Boost UUID](https://www.boost.org/doc/libs/1_73_0/libs/uuid/doc/uuid.html)
 * [Cppreferences](https://en.cppreference.com/w/)
 * [Inspiration to Log](https://www.geeksforgeeks.org/logging-system-in-cpp/)
+
+## JSON
+* [Generating JSON Parser with Quicktype](https://app.quicktype.io/)
+* [Boost JSON](https://www.boost.org/doc/libs/1_87_0/libs/json/doc/html/json/quick_look.html)
+* [nlohmann JSON](https://github.com/nlohmann/json)
+
