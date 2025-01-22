@@ -9,5 +9,6 @@
 * [Sphere Intersection Math (PDF-Drawing)](https://github.com/user-attachments/files/17803284/Sphere.Intersection.Math.pdf)
 
 ## GUI
+* [Microsoft WPF documentation](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/?view=netdesktop-8.0)
 
 ## ECS
