@@ -112,7 +112,7 @@ There are three buttons available to show additional information
 ### Show Slider Control Panel
 Multiple clicks on the slider button switch between the scaling slider and the transform sliders:
 
-| Zoom Slider| Scaling Slider|
+| FoV Slider| Scaling Slider|
 | -------- | -------    |
 | ![grafik](https://github.com/user-attachments/assets/a2011f0d-24ce-49c0-ad97-cfd3357e9175) |![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
 
