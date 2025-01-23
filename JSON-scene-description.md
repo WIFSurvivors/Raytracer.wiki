@@ -8,7 +8,9 @@ Download
 * [JSON-v2 annotated.json](https://github.com/user-attachments/files/17803427/JSON-v2.annotated.json)
 * [JSON-v2.json](https://github.com/user-attachments/files/17803428/JSON-v2.json)
 
-## v2 - Current (updated 15.11.24)
+## v3 Current (updated 23.01.25)
+The current json representation used can be found as an UML diagram in [UML_JSON](https://github.com/WIFSurvivors/Raytracer/wiki/UML-Diagrams#scene-data-in-a-json).
+## v2 - (updated 15.11.24)
 JSON contains 5 subsections: 3x Entities, 1x Resources and 1x Metadata (maybe Metadata comes in handy at a later time
 Entities and Resources are now an array so that you can iterate.
 
