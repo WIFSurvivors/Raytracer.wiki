@@ -110,7 +110,7 @@ There are three buttons available to show additional information
 
 ---
 ### Show Slider Control Panel
-Multiple clicks on the slider button switch between the scaling slider and the transform sliders:
+Multiple clicks on the slider button switch between the scaling slider and the fov slider:
 
 | FoV Slider| Scaling Slider|
 | -------- | -------    |
