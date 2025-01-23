@@ -21,4 +21,7 @@ The WIFSurvivors Raytracer is a modular, real-time raytracing engine built with 
 
 ---
 
+### Presentations
+- [Presentations section](https://github.com/WIFSurvivors/Raytracer/wiki/Presentations)
+
 For further inquiries or support, please refer to the relevant sections in this wiki or reach out via the [GitHub repository](https://github.com/WIFSurvivors/Raytracer).  
