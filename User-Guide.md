@@ -114,13 +114,13 @@ Multiple clicks on the slider button switch between the scaling slider and the t
 
 | FoV Slider| Scaling Slider|
 | -------- | -------    |
-| ![grafik](https://github.com/user-attachments/assets/a2011f0d-24ce-49c0-ad97-cfd3357e9175) |![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
+| ![image](https://github.com/user-attachments/assets/eb30056f-a280-4d32-8ea3-cb987e0b2487) | ![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
 
 
 ### Shortcuts
 * ctrl+z = undo last undoable command
 * del = remove selected entity/component
-* click on \"obj_path\" or \"mat_path\" to select an new .obj/.mtl-file
+* click on \"obj_path\" to select a new .obj-file
 
 
 ## Known Limitations
