@@ -114,7 +114,7 @@ Multiple clicks on the slider button switch between the scaling slider and the t
 
 | FoV Slider| Scaling Slider|
 | -------- | -------    |
-| ![image](https://github.com/user-attachments/assets/eb30056f-a280-4d32-8ea3-cb987e0b2487) | ![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
+| ![image](https://github.com/user-attachments/assets/8e12bbbd-69af-4a0f-a474-0a66b5d22294) | ![grafik](https://github.com/user-attachments/assets/00e9e181-2d20-42f3-8e09-85245e54e832) |
 
 
 ### Shortcuts
