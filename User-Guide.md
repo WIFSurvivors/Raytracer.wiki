@@ -99,7 +99,7 @@ The Intensity and color of the light is set in the ComponentOptions
 There are three buttons available to show additional information
 1. Log: shows the Log output and engine output 
 2. Buttons: Provides Buttons for coarse control and positioning 
-3. Sliders: Shows sliders for the different entityoptions available
+3. Sliders: Shows sliders for the different entityoptions that are available
 
 ---
 ### Show Button Control Panel
