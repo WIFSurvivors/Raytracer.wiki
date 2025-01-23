@@ -34,7 +34,7 @@ At first start the Raytracer is empty.
 When the Connect button is clicked the Engine is started and a connection is established.
 ### Layout 
 
-The Raytracer is based on the concept of an ECS (Entity-Component-System) 
+The Raytracer is based on the concept of an ECS (Entity-Component-System). 
 This allows logical independence of files and represented Raytracer Entities. 
 Each entity has options that are always the same (Translation, Rotation, Scale).
 It also can have components. Each component has individual options as well.
